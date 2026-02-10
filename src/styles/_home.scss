@@ -1,0 +1,64 @@
+.home-page {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  position: relative;
+}
+
+.home-header img {
+  max-width: 150px;
+}
+
+.time-section h2 {
+  text-align: center;
+}
+
+.time-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 10px;
+}
+
+.time-btn {
+  background: var(--bg-card);
+  color: var(--text);
+  border: 2px solid var(--border);
+  padding: 14px 8px;
+  font-size: 1rem;
+  border-radius: var(--radius);
+}
+
+.time-btn.selected {
+  border-color: var(--accent);
+  background: rgba(79, 140, 255, 0.15);
+  color: var(--accent);
+}
+
+.generate-btn {
+  width: 100%;
+  background: var(--accent);
+  color: #fff;
+  padding: 0 1rem;
+  height: 50px;
+  font-size: 1.1rem;
+  border-radius: var(--radius);
+}
+
+.generate-btn:hover {
+  background: var(--accent-hover);
+}
+
+.back-btn {
+  display: flex;
+  align-items: center;
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-size: 1rem;
+  padding: 0.25rem 0;
+  cursor: pointer;
+  svg {
+    margin-right: 0.25rem;
+  }
+}

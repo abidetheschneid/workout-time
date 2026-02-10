@@ -1,0 +1,122 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 0 1rem;
+  border-bottom: 2px solid var(--border);
+  background: var(--bg);
+  height: var(--header-height);
+  z-index: 2;
+}
+
+.section {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: var(--section-vertical-padding) var(--section-horizontal-padding);
+  overflow-y: auto;
+  overflow-x: hidden;
+  margin-top: var(--header-height);
+  margin-bottom: var(--footer-height);
+  height: calc(100vh - var(--header-height) - var(--footer-height));
+  position: relative;
+  &::before,
+  &::after {
+    content: '';
+    display: block;
+    position: fixed;
+    left: 0;
+    right: 0;
+    height: 1rem;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  &::before {
+    top: var(--header-height);
+    background: linear-gradient(var(--text-muted), transparent);
+  }
+  &::after {
+    bottom: var(--footer-height);
+    background: linear-gradient(transparent, var(--text-muted));
+  }
+  &.overset-top {
+    &::before {
+      opacity: 0.1;
+    }
+  }
+  &.overset-bottom {
+    &::after {
+      opacity: 0.1;
+    }
+  }
+}
+
+.block-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  height: var(--block-header-height);
+  h2 {
+    margin-bottom: 0;
+  }
+  &.center {
+    justify-content: center;
+  }
+}
+
+.actions {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 0 1rem 1rem 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg);
+  height: var(--footer-height);
+  border-top: 2px solid var(--border);
+  z-index: 2;
+  gap: 10px;
+}
+
+.timer-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex: 1;
+  height: calc(
+    100vh - var(--header-height) - var(--footer-height) - var(
+        --section-vertical-padding
+      ) - var(--block-header-height)
+  );
+  padding: var(--section-vertical-padding) 0;
+}
+
+.timer-header {
+  text-align: center;
+  width: 100%;
+}
+
+.timer-subhead {
+  &.work {
+    padding: 1.5rem 0;
+    border: 1px solid var(--brand-magenta);
+    border-radius: var(--radius);
+  }
+  h3 {
+    color: var(--brand-magenta);
+    font-size: 1.75rem;
+  }
+  p {
+    font-size: 1.25rem;
+    color: var(--text-muted);
+  }
+}

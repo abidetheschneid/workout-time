@@ -1,0 +1,113 @@
+.hiit-info,
+.round-counter,
+.amrap-timer {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.hiit-exercises-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.hiit-exercise-preview {
+  background: var(--bg-card);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.start-hiit-btn {
+  width: 100%;
+  background: var(--success);
+  color: #000;
+  padding: 16px;
+  font-size: 1.1rem;
+  border-radius: var(--radius);
+}
+
+.hiit-active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.phase-indicator {
+  display: inline-block;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 0.5rem 3rem;
+  font-family: 'dharma-gothic-m';
+  font-size: 5em;
+  font-style: italic;
+  line-height: 1;
+  border-radius: 80px;
+  text-align: center;
+}
+
+.phase-indicator.work {
+  background: color-mix(in srgb, var(--brand-magenta) 20%, transparent);
+  color: var(--brand-magenta);
+}
+
+.phase-indicator.rest {
+  background: color-mix(in srgb, var(--accent) 20%, transparent);
+  color: var(--accent);
+}
+
+.target-reps,
+.target-weight {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.amrap-round-btn {
+  width: 100%;
+  background: var(--accent);
+  color: #fff;
+  padding: 14px;
+  font-size: 1rem;
+  border-radius: var(--radius);
+}
+
+.skip-btn {
+  width: 100%;
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--text-secondary);
+  padding: 10px;
+  font-size: 0.85rem;
+  border-radius: var(--radius);
+  margin-top: 12px;
+}
+
+.next-exercise-hint {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-top: 12px;
+}
+
+.hiit-done {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.hiit-done h3 {
+  font-size: 1.4rem;
+  color: var(--success);
+}
+
+.amrap-result {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+}
